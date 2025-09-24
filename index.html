@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho de Química: Sulfato de Bário</title>
+    <link rel="stylesheet" href="estilos/estilos2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <script>
+        MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+          }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    </head>
+<body>
+    <header>
+        <img src="img/logo_engrenagem.png" alt="Imagem de uma engrenagem representando a química">
+        <h1>Sulfato de Bário</h1>
+    </header>
+
+    <main>
+        <section id="geral">
+            <h3>Introdução</h3>
+            <p>O sulfato de bário ($BaSO_4$) é um composto químico amplamente utilizado em diversas indústrias devido às suas propriedades únicas. Trata-se de um sal inorgânico branco, insolúvel em água, que possui uma série de aplicações importantes em áreas como medicina, indústria petrolífera, química e até mesmo na produção de materiais de contraste para exames radiológicos.</p>
+            
+            <h3>Propriedades Químicas</h3>
+            <div class="propriedades">
+                <ul>
+                    <li><strong>Nome Químico:</strong> Sulfato de Bário</li>
+                    <li><strong>Fórmula Química:</strong> $BaSO_4$</li>
+                    <li><strong>Tipo de Ligação:</strong> Iônica (entre o cátion Bário $Ba^{2+}$ e o ânion Sulfato $SO_4^{2-}$)</li>
+                    <li><strong>Estado Físico (ambiente):</strong> Sólido cristalino branco</li>
+                    <li><strong>Ponto de Fusão:</strong> 1580 °C</li>
+                    <li><strong>Ponto de Ebulição:</strong> 1600 °C (decompõe-se)</li>
+                    <li><strong>Solubilidade em Água:</strong> Praticamente insolúvel (0.0002448 g/100 mL a 20 °C)</li>
+                    <li><strong>Densidade:</strong> 4.49 g/cm³</li>
+                </ul>
+            </div>
+
+            <h3>Aplicações</h3>
+            <div class="grade">
+                <div class="app-card">
+                    <h4>1. Medicina: Exames Radiológicos</h4>
+                    <p>Uma das aplicações mais notáveis é como contraste em exames de raios X do trato gastrointestinal. Sua alta densidade o torna opaco aos raios X, permitindo delinear o sistema digestivo para diagnóstico.</p>
+                </div>
+                <div class="app-card">
+                    <h4>2. Indústria de Petróleo e Gás</h4>
+                    <p>É adicionado aos fluidos de perfuração para aumentar sua densidade. Isso ajuda a controlar a pressão de reservatórios de alta pressão, prevenindo erupções (blowouts) e estabilizando as paredes do poço.</p>
+                </div>
+                <div class="app-card">
+                    <h4>3. Produção de Pigmentos</h4>
+                    <p>Usado como um pigmento branco (conhecido como litopone ou branco fixo) em tintas, plásticos e borrachas. Ele confere brilho, opacidade e resistência química aos produtos finais.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="formulario">
+            <h2>Teste seus Conhecimentos</h2>
+            <form id="quizForm">
+                <div class="question" id="question1">
+                    <p>1. Qual o tipo de ligação química predominante no Sulfato de Bário ($BaSO_4$)?</p>
+                    <label><input type="radio" name="q1" value="a"> Covalente Polar</label>
+                    <label><input type="radio" name="q1" value="b"> Iônica</label>
+                    <label><input type="radio" name="q1" value="c"> Metálica</label>
+                    <div class="feedback"></div>
+                    <div class="extra-info">
+                        <p><strong>Correto!</strong> A ligação é iônica, formada pela atração eletrostática entre o cátion Bário ($Ba^{2+}$) e o ânion poliatômico Sulfato ($SO_4^{2-}$). Isso resulta em uma estrutura cristalina sólida e de alto ponto de fusão.</p>
+                        <img src="img/ionica.png" alt="Representação da ligação iônica do Sulfato de Bário">
+                    </div>
+                </div>
+        
+                <div class="question" id="question2" style="display: none;">
+                    <p>2. Por que o $BaSO_4$ é usado como contraste em exames de raios X?</p>
+                    <label><input type="radio" name="q2" value="a"> Porque ele reage com os tecidos do corpo.</label>
+                    <label><input type="radio" name="q2" value="b"> Porque é fluorescente sob raios X.</label>
+                    <label><input type="radio" name="q2" value="c"> Porque é denso e absorve bem a radiação X.</label>
+                    <div class="feedback"></div>
+                     <div class="extra-info">
+                        <p><strong>Exato!</strong> O Bário é um elemento com um núcleo atômico grande e denso. Essa alta densidade torna o composto opaco aos raios X, impedindo sua passagem. Assim, os órgãos preenchidos com o contraste aparecem brancos e bem definidos na radiografia.</p>
+                    </div>
+                </div>
+        
+                <div class="question" id="question3" style="display: none;">
+                    <p>3. A principal característica que torna o $BaSO_4$ útil na perfuração de poços de petróleo é sua:</p>
+                    <label><input type="radio" name="q3" value="a"> Alta densidade</label>
+                    <label><input type="radio" name="q3" value="b"> Cor branca</label>
+                    <label><input type="radio" name="q3" value="c"> Baixa solubilidade</label>
+                    <div class="feedback"></div>
+                     <div class="extra-info">
+                        <p><strong>Isso mesmo!</strong> Ao ser adicionado à lama de perfuração, o $BaSO_4$ (chamado de barita nesse contexto) aumenta a densidade do fluido. O peso dessa coluna de lama exerce uma pressão hidrostática que contraria a alta pressão do gás e do óleo no reservatório, evitando acidentes.</p>
+                    </div>
+                </div>
+
+                <div id="finalMessage" style="display: none;">
+                    <h3>🎉 Parabéns! Você concluiu o quiz com sucesso!</h3>
+                    <p>Você demonstrou um ótimo conhecimento sobre o Sulfato de Bário. Continue estudando!</p>
+                </div>
+
+                <button type="button" id="submitBtn">Verificar Resposta</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Trabalho de Química e JavaScript - 2025</p>
+        <p>Desenvolvido por: Matheus Costa de Araujo</p>
+        <p>wikipedia</p>
+        <p>consultaremedios</p>
+        <p>www.quimica.com.br</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
